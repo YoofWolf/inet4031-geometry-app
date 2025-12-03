@@ -1,7 +1,7 @@
 # INET 4031 Geometry Application
-### What Geometry Calculator Application Do?
-A simple Geomtry Calculator built with Python and Flask. Where it calculcate the following:
-- ### Cylinger Volume
+### What does the Geometry Calculator Application Do?
+A simple Geometry Calculator built with Python and Flask. Where it calculcate the following:
+- ### Cylinder Volume
 - ### Sphere Volume
 Where the end user would enter the radius and height for the Cylinder volume. For the Sphere, the end user would enter the radius to calculate the volume.
 

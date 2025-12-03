@@ -1,9 +1,18 @@
 # INET 4031 Geometry Application
-## What Geometry Calculator Application Do?
-Using a simplie Geometry Calculator Applicaiton using the Cylinder and Sphere calculations. The Sphere we calculating the volume of it, using what the user type for radius.
-while the Clinder we calculating the radious 
-## How we doing this?
-We doing this by using Docker Containers to do web application that coniste the hardware of the virtual machinne (Virtual Box), Opeeating system, Platform dependecies like Apache and PHP.
-The cointainer cointains coinaints a bundle of files where its "enough" files to run. Using tools like Visual Studio to build the container and build the image and run the cotainer on the webpage.
+### What Geometry Calculator Application Do?
+A simple Geomtry Calculator built with Python and Flask. Where it calculcate the following:
+- ### Cylinger Volume
+- ### Sphere Volume
+Where the end user would enter the radius and height for the Cylinder volume. For the Sphere, the end user would enter the radius to calculate the volume.
+
+### How are we doing this?
+We are doing this using Docker cotainers. Where Docker would bundle everything that a app may need into a image. Instead of mannually install each time like python, Flask, PHP, Apache, etc.
+What we did:
+- Created a docker file
+- Build the image on Ubuntu Docker VM using Microsoft Visual Studio
+- Ran the container with a port 5000 (why 5000? to Avoid administrative priviliges)
+- Access the application on web browers using the Docker VM IP address
+
+
 
 
